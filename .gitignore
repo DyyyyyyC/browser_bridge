@@ -1,0 +1,32 @@
+# Python cache & test artifacts
+__pycache__/
+*.py[cod]
+*.pyo
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.tmp/
+.venv/
+venv/
+
+# Local runtime state, secrets, paired devices, flows, elements & run history
+data/
+
+# Internal docs, local tests, local verification scripts & private platform adapters
+docs/
+tests/
+scripts/verify_picker_real_sites.py
+sdk/python/platform_adapter.py
+
+# Local environment & logs
+.env
+.env.*
+!.env.example
+*.log
+
+# Editor & OS files
+.vscode/
+.idea/
+*.swp
+.DS_Store
+Thumbs.db
